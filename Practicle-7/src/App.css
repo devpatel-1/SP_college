@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+}
+
+/* Full Page Layout */
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.header {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+.header h1 {
+  margin-bottom: 8px;
+}
+
+/* Main Content */
+.main {
+  flex: 1;
+  padding: 40px 20px;
+}
+
+/* Form Container */
+.form-container {
+  width: 500px;
+  max-width: 100%;
+  margin: auto;
+  padding: 30px;
+
+  background-color: white;
+
+  border-radius: 10px;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 12px;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  padding: 12px;
+
+  border: 1px solid #ccc;
+  border-radius: 5px;
+
+  font-size: 15px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* Submit Button */
+button {
+  margin-top: 25px;
+  padding: 12px;
+
+  background-color: #222;
+  color: white;
+
+  border: none;
+  border-radius: 5px;
+
+  font-size: 16px;
+
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #444;
+}
+
+/* Error Messages */
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* Confirmation Message */
+.success {
+  margin-top: 20px;
+  padding: 15px;
+
+  background-color: #d4edda;
+  color: #155724;
+
+  border-radius: 5px;
+
+  text-align: center;
+}
+
+/* Footer */
+.footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
